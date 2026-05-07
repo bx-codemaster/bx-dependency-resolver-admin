@@ -22,7 +22,19 @@
  */
 
   define('MODULE_BX_DEPENDENCY_RESOLVER_TEXT_TITLE', 'BX Dependency Resolver');
-  define('MODULE_BX_DEPENDENCY_RESOLVER_TEXT_DESCRIPTION', '<h3 style="margin-top:0; display:flex; align-items:center; gap:8px;">' . xtc_image(DIR_WS_ICONS.'heading/bx_depres.png', 'BX Dependency Resolver', '', '', 'style="max-height: 32px;"') . ' BX Dependency Resolver</h3><p>ist ein professionelles Verwaltungstool für Modified eCommerce Shopsofware, das Abhängigkeiten zwischen Modulen erkennt und Konflikte automatisch löst.</p>');
+
+  define('MODULE_BX_DEPENDENCY_RESOLVER_TEXT_DESCRIPTION', '
+<details class="bxac-card">
+  <summary class="bxac-summary" style="list-style: none;">
+  <span class="bxac-arrow">▸</span>
+  <span class="bxac-title">' . xtc_image(DIR_WS_ICONS.'heading/bx_depres.png', 'BX Dependency Resolver', '', '', 'style="max-height: 32px; vertical-align: middle; margin-right: 8px;"') . 'BX Dependency Resolver</span>
+</summary>
+  <div class="bxac-body">
+    <h3 style="margin-top: 0;">Professionelles Verwaltungstool</h3>
+    <p>Ein professionelles Verwaltungstool für Modified eCommerce Shopsofware, das Abhängigkeiten zwischen Modulen erkennt und Konflikte automatisch löst.</p>
+    </div>
+</details>');
+
   define('MODULE_BX_DEPENDENCY_RESOLVER_SORT_ORDER_TITLE', 'Sortierreihenfolge');
   define('MODULE_BX_DEPENDENCY_RESOLVER_SORT_ORDER_DESC', 'Die Sortierreihenfolge des Moduls im Admin-Systemmodul-Bereich (niedrigste Nummer wird zuerst angezeigt).');
   define('MODULE_BX_DEPENDENCY_RESOLVER_STATUS_TITLE', 'Modul aktiv?');

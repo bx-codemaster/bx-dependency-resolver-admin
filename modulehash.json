@@ -9,7 +9,7 @@
                 "/admin/includes/extra/javascript/bx_dependency_resolver_admin.php": "ffa91239d01ddb76edd09e43e48c14e1",
                 "/admin/includes/extra/menu/bx_dependency_resolver_admin.php": "05b4e24a2ba7028b5b674ee0f6963f59",
                 "/admin/includes/modules/system/bx_dependency_resolver_admin.php": "201c28f7dbdd608556256638b839e28e",
-                "/cache/bx_dependency_resolver/registry.cache": "d41d8cd98f00b204e9800998ecf8427e",
+                "/cache/bx_dependency_resolver/registry.cache": "2ac6d84175ecc0f9bfa7aa2be8098ecc",
                 "/includes/classes/bx_dependency_resolver.php": "2cc80d3340d11abad0e71d32011d5e48",
                 "/includes/external/bx_composer_libs/modified_barcode/composer.json": "6350b6df6daffbc5a952580aa929c276",
                 "/includes/external/bx_composer_libs/modified_barcode/composer.lock": "6c6f59f328f671182b86f59acdde4444",
