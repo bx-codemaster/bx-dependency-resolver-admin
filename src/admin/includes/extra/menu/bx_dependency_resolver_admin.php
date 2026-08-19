@@ -30,7 +30,7 @@ if( defined("MODULE_BX_DEPENDENCY_RESOLVER_STATUS") && 'true' === MODULE_BX_DEPE
 	}
 	
 	//BOX_HEADING_TOOLS = Name der box in der der neue Menueeintrag erscheinen soll
-	$add_contents[BOX_HEADING_TOOLS][] = array(
+	$add_contents[BOX_HEADING_BX_MODULES][] = array(
 		'admin_access_name' => 'bx_dependency_resolver_admin',  //Eintrag fuer Adminrechte
 		'filename'   => 'bx_dependency_resolver_admin.php',     //Dateiname der neuen Admindatei
 		'boxname'    => MENU_NAME_BX_DEPENDENCY_RESOLVER,       //Anzeigename im Menue

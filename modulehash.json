@@ -7,10 +7,9 @@
                 "/admin/images/icons/heading/bx_depres.png": "c33fa6fcba4c7fdfc489c0a38b2da635",
                 "/admin/includes/extra/css/bx_dependency_resolver_admin.php": "a8b48cca236d840c1db1dbfd0e06b58f",
                 "/admin/includes/extra/javascript/bx_dependency_resolver_admin.php": "ffa91239d01ddb76edd09e43e48c14e1",
-                "/admin/includes/extra/menu/bx_dependency_resolver_admin.php": "05b4e24a2ba7028b5b674ee0f6963f59",
+                "/admin/includes/extra/menu/bx_dependency_resolver_admin.php": "5ae4cac1035fab6a81b20231fe55e28e",
                 "/admin/includes/modules/system/bx_dependency_resolver_admin.php": "201c28f7dbdd608556256638b839e28e",
-                "/cache/bx_dependency_resolver/registry.cache": "2ac6d84175ecc0f9bfa7aa2be8098ecc",
-                "/includes/classes/bx_dependency_resolver.php": "2cc80d3340d11abad0e71d32011d5e48",
+                "/includes/classes/bx_dependency_resolver.php": "41fd8325ee9686daf59e126f7d18d692",
                 "/includes/external/bx_composer_libs/modified_barcode/composer.json": "6350b6df6daffbc5a952580aa929c276",
                 "/includes/external/bx_composer_libs/modified_barcode/composer.lock": "6c6f59f328f671182b86f59acdde4444",
                 "/includes/external/bx_composer_libs/modified_barcode/vendor/autoload.php": "7cee3210eba35e5aa9371a39461b9f01",
@@ -502,9 +501,9 @@
                 "/includes/external/bx_composer_libs/modified_tcpdf/vendor/tecnickcom/tcpdf/tools/convert_fonts_examples.txt": "01d1bb3c8c8bdb35f3837e2715dbe681",
                 "/includes/external/bx_composer_libs/modified_tcpdf/vendor/tecnickcom/tcpdf/tools/tcpdf_addfont.php": "9467022f9c3f6c7aef00b3896e0ba092",
                 "/lang/english/extra/admin/bx_dependency_resolver_admin.php": "9c766fa940c6e39dcdbcbfce292d57ac",
-                "/lang/english/modules/system/bx_dependency_resolver_admin.php": "952a57b5f0d990ac5c3278eac85f1edf",
+                "/lang/english/modules/system/bx_dependency_resolver_admin.php": "a265d78bf20343365851138bc2a6c9f0",
                 "/lang/german/extra/admin/bx_dependency_resolver_admin.php": "3f7b3cb6dbafc9b9d3bea7169e1a9d3c",
-                "/lang/german/modules/system/bx_dependency_resolver_admin.php": "521407c9e83b79597b0ec4abd7b1a4b7"
+                "/lang/german/modules/system/bx_dependency_resolver_admin.php": "1bfcced7335d434fbbb9c6917f3b3a7a"
             }
         },
         "shop-vendor-mmlc": {
